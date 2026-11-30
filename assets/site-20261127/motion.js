@@ -86,7 +86,7 @@
       prepare(heading, 'letters');
       if (plans.has(heading)) splitHeading(heading);
     });
-    const supporting = ['.hero-side > p', '.hero-side > .button', '.attention-copy > p', '.attention-stat', '.app-intro-copy > p', '.app-mechanics > div', '.tag-copy > .body-copy', '.capsule-copy > .body-copy', '.capsule-copy > .text-link', '.impact-intro > p', '.impact-intro > .text-link', '.metric'].join(',');
+    const supporting = ['.hero-side > p', '.hero-learn-more', '.attention-copy > p', '.attention-stat', '.app-intro-copy > p', '.app-mechanics > div', '.tag-copy > .body-copy', '.capsule-copy > .body-copy', '.capsule-copy > .text-link', '.impact-intro > p', '.impact-intro > .text-link', '.metric'].join(',');
     document.querySelectorAll(supporting).forEach(element => {
       const delay = element.matches('.hero-side > .btn, .product-copy > .text-link') ? 200
         : element.matches('.hero-side > p, .product-copy > p, .impact .lead') ? 100 : 0;
