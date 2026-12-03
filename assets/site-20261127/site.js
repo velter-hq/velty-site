@@ -22,7 +22,7 @@ function syncMotion() {
   const disabled = motionIsDisabled();
   document.documentElement.dataset.motion = disabled ? 'off' : 'on';
   videos.forEach(video => {
-    if (disabled || !visibleVideos.has(video) || manuallyPaused.has(video)) video.pause();
+    if (disabled || document.hidden || !visibleVideos.has(video) || manuallyPaused.has(video)) video.pause();
     else playVideo(video);
   });
   motionToggle.textContent = disabled ? t('Включить анимацию') : t('Отключить анимацию');
@@ -42,6 +42,7 @@ if ('IntersectionObserver' in window) {
 }
 syncMotion();
 reducedMotion.addEventListener('change', syncMotion);
+document.addEventListener('visibilitychange', syncMotion);
 motionToggle.addEventListener('click', () => {
   saveMotionChoice(motionIsDisabled() ? 'on' : 'off');
   syncMotion();
