@@ -160,7 +160,7 @@ form.addEventListener('submit', async event => {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 15000);
   try {
-    const response = await fetch(feedbackEndpoint, {method: 'POST', credentials:'omit', signal:controller.signal, headers: {'Content-Type': 'application/json'}, body: JSON.stringify({email: email.value.trim(), message: message.value.trim(), consent: consent.checked, website: form.elements.company_url.value, locale:document.documentElement.lang, request_id:feedbackAttempt.id})});
+    const response = await fetch(feedbackEndpoint, {method: 'POST', credentials:'omit', signal:controller.signal, headers: {'Content-Type': 'application/json'}, body: JSON.stringify({email: email.value.trim(), message: (form.elements.topic?.value ? '[' + form.elements.topic.value + '] ' : '') + message.value.trim(), consent: consent.checked, website: form.elements.company_url.value, locale:document.documentElement.lang, request_id:feedbackAttempt.id})});
     const result = await response.json();
     if (!response.ok || result.ok !== true) throw new Error(response.status === 429 ? t('Слишком много попыток. Попробуйте ещё раз через 10 минут.') : t('Не удалось отправить сообщение. Попробуйте ещё раз.'));
     setStatus(t('Сообщение отправлено. Ответим на указанный email.'), false, true);

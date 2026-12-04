@@ -8,9 +8,9 @@
   <title>Velty — Focus on what matters</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261127">
   <link rel="preload" href="/assets/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site-20261127/site.css?v=20261205-logo-play">
+  <link rel="stylesheet" href="/assets/site-20261127/site.css?v=20261205-contact">
   <link rel="stylesheet" href="/assets/site-20261127/motion.css">
-  <script src="/assets/site-20261127/site.js?v=20261204-about-js2" defer></script>
+  <script src="/assets/site-20261127/site.js?v=20261205-contact" defer></script>
   <script src="/assets/site-20261127/motion.js?v=20261130-capsule-light" defer></script>
 <link rel="canonical" href="https://velty.me/"><link rel="alternate" hreflang="en" href="https://velty.me/"><link rel="alternate" hreflang="ru" href="https://velty.me/ru/"><link rel="alternate" hreflang="x-default" href="https://velty.me/"><script id="language-routing">(()=>{const explicit=new URLSearchParams(location.search).get('lang');let saved;try{saved=localStorage.getItem('velty.language');if(explicit==='ru'||explicit==='en')localStorage.setItem('velty.language',explicit);}catch{}const preferred=explicit||saved||((navigator.languages?.[0]||navigator.language||'en').toLowerCase().startsWith('ru')?'ru':'en');if(document.documentElement.lang==='en'&&preferred==='ru'){location.replace('/ru/'+location.search+location.hash);}})();</script></head>
 <body id="top">
@@ -124,10 +124,10 @@
   </div></section>
 
   <section class="contact" id="contact" aria-labelledby="contact-title">
-    <h2 id="contact-title">Let’s talk</h2>
+    <div class="contact-intro"><h2 id="contact-title">Let’s talk</h2><p class="contact-lead">Questions about the app, ordering a tag, Velty for schools and teams. We reply within 1–2 business days.</p><ul class="contact-direct"><li><span>Telegram</span><a href="https://t.me/velty" target="_blank" rel="noopener">@velty</a></li><li><span>Email</span><a href="mailto:hello@velter.co">hello@velter.co</a></li></ul></div>
     <form class="contact-form" id="contact-form" novalidate>
       <div class="field"><label for="contact-email">Your email</label><input id="contact-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Your email" required maxlength="254" aria-describedby="email-error"><span class="field-error" id="email-error" hidden></span></div>
-      <div class="field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" placeholder="Message: tell us how we can help" required maxlength="5000" rows="3" aria-describedby="message-error"></textarea><span class="field-error" id="message-error" hidden></span></div>
+      <fieldset class="topic-chips"><legend>Topic</legend><label><input type="radio" name="topic" value="App" checked><span>App</span></label><label><input type="radio" name="topic" value="Tag"><span>Tag</span></label><label><input type="radio" name="topic" value="Schools and teams"><span>Schools and teams</span></label><label><input type="radio" name="topic" value="Other"><span>Other</span></label></fieldset><div class="field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" placeholder="For example: the pause doesn’t appear when I open Instagram" required maxlength="5000" rows="3" aria-describedby="message-error"></textarea><span class="field-error" id="message-error" hidden></span></div>
       <label class="consent"><input id="contact-consent" name="consent" type="checkbox" required aria-describedby="form-status"><span>I agree to personal data processing under the <a href="privacy.html#feedback" target="_blank" rel="noopener">privacy policy</a>.</span></label>
       <div class="honeypot" aria-hidden="true"><label>Leave empty <input name="company_url" tabindex="-1" autocomplete="off"></label></div>
       <button class="button button-solid contact-submit" type="submit"><span>Send message</span><svg class="arrow" aria-hidden="true"><use href="#arrow"></use></svg></button>
