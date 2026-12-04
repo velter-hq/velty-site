@@ -166,13 +166,13 @@ form.addEventListener('submit', async event => {
 });
 
 if (!document.querySelector('#order-form')) {
-  // EN: the order button only reveals how to order, there is no form.
+  // EN: no order form, the button opens "How ordering works".
   const infoOpen = document.querySelector('#order-open');
-  const infoPanel = document.querySelector('#order-panel');
+  const infoHow = document.querySelector('#order-how');
   infoOpen?.addEventListener('click', () => {
-    const open = infoOpen.getAttribute('aria-expanded') !== 'true';
-    infoOpen.setAttribute('aria-expanded', String(open));
-    infoPanel.hidden = !open;
+    infoHow.open = true;
+    infoOpen.setAttribute('aria-expanded', 'true');
+    infoHow.scrollIntoView({behavior: 'smooth', block: 'center'});
   });
 } else {
 const orderOpen = document.querySelector('#order-open');
