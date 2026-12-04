@@ -152,3 +152,4 @@ main .arrow,.footer .arrow{display:none}.nav-download .arrow,#order-open .arrow{
 .capsule-credentials p,.press p,.metric-number small,.metric p,.consent span,.consent{font-size:.8125rem}
 .design-award p,.award p{font-size:.8125rem}.text-link{font-size:.9375rem}
 .impact-intro .text-link,a.text-link{font-size:.9375rem!important}
+@media(max-width:650px){.nav-download .arrow{display:none}}
