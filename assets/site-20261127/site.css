@@ -170,3 +170,9 @@ main .arrow,.footer .arrow{display:none}.nav-download .arrow,#order-open .arrow{
 @media(max-width:900px){.impact-panel.ap{padding:48px 28px 32px}.ap-head{grid-template-columns:1fr;gap:20px}.ap-grid{grid-template-columns:1fr;gap:56px;margin-top:56px}.ap-t{font-size:2.875rem}.ap-notes{margin-top:48px}}
 .ap-t sup{vertical-align:baseline;top:-1.9em;margin-left:2px}
 .ap-t{font-size:3.5rem}
+.ap-bar{background:transparent}
+.ap-sub{margin-top:10px;font-size:1.375rem;line-height:1.35;color:var(--paper)}
+.ap-people{display:flex;gap:10px;margin-top:32px}.ap-people svg{fill:#4d4741}.ap-people svg.on{fill:#58B78F}
+@media(max-width:900px){.ap-t{font-size:2.25rem}.ap-tile:last-child .ap-t{font-size:3.5rem}.ap-people{gap:6px}.ap-people svg{width:22px;height:32px}.ap-sub{font-size:1.125rem}}
+@media(min-width:901px){.ap-tile:last-child .ap-t{font-size:4.5rem;line-height:1}}
+.ap-row:not(.is-after) .ap-bar i{background:#E5554A}.ap-row:not(.is-after) span:last-child{color:#F08A80}
