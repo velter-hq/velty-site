@@ -197,3 +197,8 @@ main .arrow,.footer .arrow{display:none}.nav-download .arrow,#order-open .arrow{
 @media(max-width:900px){.contact>.contact-photo .hand-note{font-size:1.5rem}}
 .contact>.contact-photo{box-shadow:0 1px 1px rgba(50,45,42,.10),0 3px 6px rgba(50,45,42,.10),0 14px 24px -6px rgba(50,45,42,.22),0 34px 60px -20px rgba(50,45,42,.38);background:#fbfaf7}
 .contact>.contact-photo img{box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+/* research block compact */
+.impact-panel.ap{padding:56px 64px 36px}.ap-head{align-items:end}.ap-head p{font-size:1rem}
+.ap-grid{margin-top:48px;gap:64px}.ap-t{font-size:2.875rem;line-height:1.08}.ap-tile:last-child .ap-t{font-size:3.5rem}.ap-sub{font-size:1.125rem;margin-top:6px}
+.ap-bars{margin-top:24px;gap:10px}.ap-notes{margin-top:36px;padding-top:14px;max-width:none}
+@media(max-width:900px){.impact-panel.ap{padding:40px 24px 28px}.ap-grid{margin-top:36px;gap:40px}.ap-t{font-size:2rem}.ap-tile:last-child .ap-t{font-size:2.875rem}.ap-notes{margin-top:28px}}
