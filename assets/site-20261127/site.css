@@ -107,3 +107,4 @@ html[data-motion="off"] *,html[data-motion="off"] *::before,html[data-motion="of
 .faq-page{border-top:0;padding-top:64px}
 @media(min-width:901px){.header-inner{justify-content:space-between}}
 @media(min-width:901px) and (max-width:1200px){.nav-links>a{padding-inline:9px}.header-inner{gap:12px}.languages a{padding-inline:8px;min-width:36px}}
+@media(min-width:901px){.hero-top{grid-template-columns:minmax(0,1fr) 420px}.hero-side{align-self:end}.hero-side p{font-size:1.375rem;line-height:1.45}}
