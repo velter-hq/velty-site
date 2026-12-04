@@ -93,4 +93,4 @@ html[data-motion="off"] *,html[data-motion="off"] *::before,html[data-motion="of
 .contact-form .consent{min-height:0;padding-block:2px}.contact-form .consent+.consent{margin-top:-12px}
 .order-form{gap:12px}.order-form .field>label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.order-form textarea{height:88px}
 #contact-form{gap:12px}#contact-form .field>label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.tag-device{height:306px}.tag-device>img{left:0;top:0;width:424px;height:auto;object-fit:initial;}.nfc-pill{left:429px;top:84px}@media(max-width:1200px){.tag-device{height:186px}.tag-device>img{width:258px;left:-43px}.nfc-pill{left:228px;top:36px}}
+.tag-device{height:306px}.tag-device>img{left:30px;top:0;width:424px;height:auto;object-fit:initial;}.nfc-pill{left:449px;top:84px}@media(max-width:1200px){.tag-device{height:186px}.tag-device>img{width:258px;left:-25px}.nfc-pill{left:238px;top:36px}}
