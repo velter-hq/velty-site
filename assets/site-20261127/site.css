@@ -104,3 +104,4 @@ html[data-motion="off"] *,html[data-motion="off"] *::before,html[data-motion="of
 @media(min-width:901px){.nav-download{display:flex}.nav-contact:not(.nav-download){display:none}.nav-links .menu-only{display:block}}
 .faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,720px);gap:48px;padding-block:80px;border-top:1px solid var(--line)}.faq h2{font-size:2.5rem;line-height:1.15}.faq .order-details{margin-top:0;font-size:1rem;line-height:1.5}.faq .order-details summary{gap:16px;font-weight:500}.faq .order-details p{font-size:.9375rem}.faq .order-details a{text-decoration:underline;text-underline-offset:4px}.faq-list{border-bottom:1px solid var(--line)}
 @media(max-width:900px){.faq{grid-template-columns:1fr;gap:24px;padding-block:56px}.faq h2{font-size:2rem}}
+.faq-page{border-top:0;padding-top:64px}
