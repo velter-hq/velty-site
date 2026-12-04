@@ -179,3 +179,9 @@ main .arrow,.footer .arrow{display:none}.nav-download .arrow,#order-open .arrow{
 .ap-notes{font-size:.6875rem;margin-top:56px;padding-top:16px;gap:2px;color:#7d746b}
 .contact-intro{display:grid;gap:32px;align-content:start}.contact-photo{margin:0;border-radius:32px;overflow:hidden;aspect-ratio:3/2;max-width:640px}.contact-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 @media(max-width:900px){.contact-intro{gap:24px}.contact-photo{border-radius:24px}}
+@media(min-width:901px){.contact{grid-template-columns:minmax(0,1fr) 420px;grid-template-areas:"photo title" "photo form";column-gap:64px;row-gap:32px;align-items:start}.contact>.contact-photo{grid-area:photo;max-width:none;aspect-ratio:auto;height:100%;min-height:420px}.contact>h2{grid-area:title;align-self:start}.contact>.contact-form{grid-area:form}}
+.contact-photo{position:relative}.hand-note{position:absolute;right:0;bottom:0;padding:14px 22px 10px 26px;background:var(--paper);border-top-left-radius:28px;font-family:"Velty Hand",cursive;font-size:1.5rem;line-height:1.1;color:#7d766e;transform:none}
+.hand-note:before,.hand-note:after{content:"";position:absolute;width:28px;height:28px;background:radial-gradient(circle at 0 0,transparent 27.5px,var(--paper) 28px)}.hand-note:before{right:0;top:-28px}.hand-note:after{left:-28px;bottom:0}
+@media(max-width:900px){.contact>.contact-photo{order:2}.contact>h2{order:1}.contact>.contact-form{order:3}.hand-note{font-size:1.125rem;padding:10px 16px 8px 18px;border-top-left-radius:20px}}
+@media(min-width:901px){.contact>.contact-photo{min-height:0}}
+@media(min-width:901px){.contact>.contact-photo img{position:absolute;inset:0}}
