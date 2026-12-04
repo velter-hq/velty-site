@@ -176,3 +176,4 @@ main .arrow,.footer .arrow{display:none}.nav-download .arrow,#order-open .arrow{
 @media(max-width:900px){.ap-t{font-size:2.25rem}.ap-tile:last-child .ap-t{font-size:3.5rem}.ap-people{gap:6px}.ap-people svg{width:22px;height:32px}.ap-sub{font-size:1.125rem}}
 @media(min-width:901px){.ap-tile:last-child .ap-t{font-size:4.5rem;line-height:1}}
 .ap-row:not(.is-after) .ap-bar i{background:#E5554A}.ap-row:not(.is-after) span:last-child{color:#F08A80}
+.ap-notes{font-size:.6875rem;margin-top:56px;padding-top:16px;gap:2px;color:#7d746b}
