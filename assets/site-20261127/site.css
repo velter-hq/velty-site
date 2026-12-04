@@ -83,3 +83,4 @@ html[data-motion="off"] *,html[data-motion="off"] *::before,html[data-motion="of
 .attention-card video{display:block;width:100%;height:100%;object-fit:cover}
 @media(min-width:901px) and (max-width:1100px){.attention{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 40px}.attention-copy{grid-column:1/-1;max-width:600px}.attention-copy h2{max-width:480px}.attention-stat{align-self:center}}
 @media(max-width:650px){.attention-grid{grid-row:2}.attention-stat{grid-row:3}}
+.nfc-arc{animation:nfc-pulse 2.4s ease-in-out infinite}.nfc-arc:nth-of-type(2){animation-delay:.3s}.nfc-arc:nth-of-type(3){animation-delay:.6s}@keyframes nfc-pulse{0%,70%,100%{stroke-opacity:.3}25%{stroke-opacity:1}}@media(prefers-reduced-motion:reduce){.nfc-arc{animation:none}}
