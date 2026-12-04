@@ -225,7 +225,7 @@ orderForm.addEventListener('submit', async event => {
   const errors = [
     [name, name.value.trim().length < 2 ? t('Укажите имя.') : ''],
     [phone, !/^\d{10,15}$/.test(phone.value.replace(/\D/g, '')) ? t('Укажите телефон с кодом страны или оператора.') : ''],
-    [email, email.value.trim() && !email.validity.valid ? t('Проверьте email или оставьте поле пустым.') : ''],
+    [email, !email.value.trim() ? t('Укажите email.') : !email.validity.valid ? t('Проверьте email: например, name@example.com.') : ''],
     [address, address.value.trim().length < 10 ? t('Укажите индекс, город и полный адрес доставки.') : delivery.length > 300 ? t('Сократите адрес и комментарий: вместе они должны быть не длиннее 300 символов.') : '']
   ];
   let firstInvalid;
