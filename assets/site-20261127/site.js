@@ -57,6 +57,7 @@ motionToggle.addEventListener('click', () => {
 });
 const heroVideo = document.querySelector('.hero-media video');
 const heroPause = document.querySelector('.hero-pause');
+if (heroVideo && heroPause) {  // About pages have no hero video
 function syncHeroControl() {
   const paused = heroVideo.paused;
   heroPause.classList.toggle('is-paused', paused);
@@ -73,6 +74,7 @@ heroPause.addEventListener('click', () => {
 heroVideo.addEventListener('play', syncHeroControl);
 heroVideo.addEventListener('pause', syncHeroControl);
 syncHeroControl();
+}
 
 const menu = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav-links');
@@ -98,6 +100,7 @@ document.addEventListener('click', event => { if (!event.target.closest('.nav-pi
 window.matchMedia('(min-width: 901px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 
 const form = document.querySelector('#contact-form');
+if (form) {  // About pages have no contact form
 const email = form.elements.email;
 const message = form.elements.message;
 const consent = form.elements.consent;
@@ -172,6 +175,7 @@ form.addEventListener('submit', async event => {
     submit.querySelector('span').textContent = t('Отправить сообщение');
   }
 });
+}
 
 if (!document.querySelector('#order-form')) {
   // EN: no order form, the button opens "How ordering works".
