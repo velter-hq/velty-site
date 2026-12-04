@@ -169,3 +169,4 @@ main .arrow,.footer .arrow{display:none}.nav-download .arrow,#order-open .arrow{
 .ap-notes{margin-top:72px;padding-top:20px;border-top:1px solid #4d4741;display:grid;gap:6px;font-size:.8125rem;line-height:1.5;color:#8a8178;max-width:88ch}.ap-notes a{color:#b7afa6;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){.impact-panel.ap{padding:48px 28px 32px}.ap-head{grid-template-columns:1fr;gap:20px}.ap-grid{grid-template-columns:1fr;gap:56px;margin-top:56px}.ap-t{font-size:2.875rem}.ap-notes{margin-top:48px}}
 .ap-t sup{vertical-align:baseline;top:-1.9em;margin-left:2px}
+.ap-t{font-size:3.5rem}
