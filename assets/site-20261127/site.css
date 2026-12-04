@@ -202,3 +202,4 @@ main .arrow,.footer .arrow{display:none}.nav-download .arrow,#order-open .arrow{
 .ap-grid{margin-top:48px;gap:64px}.ap-t{font-size:2.875rem;line-height:1.08}.ap-tile:last-child .ap-t{font-size:3.5rem}.ap-sub{font-size:1.125rem;margin-top:6px}
 .ap-bars{margin-top:24px;gap:10px}.ap-notes{margin-top:36px;padding-top:14px;max-width:none}
 @media(max-width:900px){.impact-panel.ap{padding:40px 24px 28px}.ap-grid{margin-top:36px;gap:40px}.ap-t{font-size:2rem}.ap-tile:last-child .ap-t{font-size:2.875rem}.ap-notes{margin-top:28px}}
+@media(max-width:650px){.impact-panel.ap h2{font-size:2.25rem;line-height:1.12}.ap-head p{font-size:.9375rem}.ap-grid{margin-top:28px;gap:32px}}
