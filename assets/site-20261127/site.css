@@ -207,3 +207,4 @@ main .arrow,.footer .arrow{display:none}.nav-download .arrow,#order-open .arrow{
 @media(prefers-reduced-motion:reduce){.about-video video{display:none}.about-video img{display:block}}
 html[data-motion="off"] .about-video video{display:none}html[data-motion="off"] .about-video img{display:block}
 .about-video img{display:none!important}@media(prefers-reduced-motion:reduce){.about-video img{display:block!important}}html[data-motion="off"] .about-video img{display:block!important}
+.about-video video{aspect-ratio:auto;height:min(64vh,620px);max-height:none;object-fit:cover;object-position:50% 45%}@media(max-width:650px){.about-video video{height:auto;aspect-ratio:4/3}}
