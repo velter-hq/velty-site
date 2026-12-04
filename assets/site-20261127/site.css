@@ -185,3 +185,10 @@ main .arrow,.footer .arrow{display:none}.nav-download .arrow,#order-open .arrow{
 @media(max-width:900px){.contact>.contact-photo{order:2}.contact>h2{order:1}.contact>.contact-form{order:3}.hand-note{font-size:1.125rem;padding:10px 16px 8px 18px;border-top-left-radius:20px}}
 @media(min-width:901px){.contact>.contact-photo{min-height:0}}
 @media(min-width:901px){.contact>.contact-photo img{position:absolute;inset:0}}
+/* photo as a printed card */
+.contact>.contact-photo{background:#fff;padding:12px 12px 0;border-radius:6px;box-shadow:0 1px 2px rgba(50,45,42,.08),0 18px 40px -18px rgba(50,45,42,.35);transform:rotate(-2deg);overflow:visible;display:flex;flex-direction:column}
+.contact>.contact-photo img{position:static!important;inset:auto;border-radius:3px;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 35%}
+.contact>.contact-photo .hand-note{position:static;background:none;padding:14px 6px 16px;border-radius:0;text-align:center;color:#5f5952;font-size:1.625rem}
+.contact>.contact-photo .hand-note:before,.contact>.contact-photo .hand-note:after{content:none}
+@media(min-width:901px){.contact>.contact-photo{height:auto;align-self:center;max-width:560px;justify-self:center}}
+@media(max-width:900px){.contact>.contact-photo{transform:rotate(-1.5deg);margin-inline:6px}.contact>.contact-photo .hand-note{font-size:1.25rem}}
