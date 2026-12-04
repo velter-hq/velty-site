@@ -213,3 +213,8 @@ html[data-motion="off"] .about-video video{display:none}html[data-motion="off"] 
 @media(max-width:900px){.about-intro{padding-block:32px 48px;gap:28px}.about-intro .about-video{order:2}.about-copy{order:1}.about-intro .about-video video{aspect-ratio:4/3}.about-copy h1{font-size:2.875rem}}
 @media(min-width:901px){.about-intro .about-video video{aspect-ratio:auto;height:min(72vh,680px)!important;max-height:none}}.about-copy .about-lead{margin-bottom:8px}
 .about-copy h1{font-size:3.5rem}@media(max-width:900px){.about-copy h1{font-size:2.5rem}}
+/* about: more air, Apple-like rhythm */
+@media(min-width:901px){.about-intro{column-gap:96px}}
+.about-copy{max-width:36em}.about-copy h1{line-height:1.04}.about-copy .about-lead{margin-top:32px;margin-bottom:0;font-size:1.375rem;line-height:1.42;letter-spacing:-.01em}
+.about-copy .body-copy{margin-top:24px;font-size:1.0625rem;line-height:1.65;color:#6b655f}.about-copy .about-lead+.body-copy{margin-top:32px}
+@media(max-width:900px){.about-copy .about-lead{margin-top:20px;font-size:1.1875rem}.about-copy .about-lead+.body-copy{margin-top:24px}.about-copy .body-copy{margin-top:18px;font-size:1rem}}
