@@ -133,3 +133,4 @@ html[data-motion="off"] *,html[data-motion="off"] *::before,html[data-motion="of
 .app-v2 .mockup-grid{margin-top:32px}.app-foot{margin-top:20px;padding-top:20px}.app-science b{font-size:1.75rem}.app-science span{font-size:.875rem}.app-bridge{font-size:.9375rem}
 @media(max-width:900px){.app-v2 h2{font-size:2.25rem}.app-v2 .mockup-grid{margin-top:24px}}
 .app-intro-copy .app-points{margin-top:20px}
+.app-mech-left .app-points{margin-top:24px}
