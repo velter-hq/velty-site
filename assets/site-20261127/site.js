@@ -165,6 +165,7 @@ form.addEventListener('submit', async event => {
   }
 });
 
+if (document.querySelector('#order-form')) {
 const orderOpen = document.querySelector('#order-open');
 const orderPanel = document.querySelector('#order-panel');
 const orderForm = document.querySelector('#order-form');
@@ -257,6 +258,56 @@ orderForm.addEventListener('submit', async event => {
     orderSubmit.querySelector('span').textContent = t('Отправить заказ · 1 990 ₽');
   }
 });
+}
+
+// EN: no international shipping yet, collect emails through the feedback service.
+const notifyOpen = document.querySelector('#notify-open');
+const notifyForm = document.querySelector('#notify-form');
+if (notifyOpen && notifyForm) {
+  const notifyPanel = document.querySelector('#notify-panel');
+  const notifyStatus = document.querySelector('#notify-status');
+  const notifyEmail = notifyForm.elements.email;
+  const notifySubmit = notifyForm.querySelector('[type=submit]');
+  let notifyAttempt = null;
+  const showNotify = (text, error = false) => { notifyStatus.textContent = text; notifyStatus.classList.toggle('is-error', error); notifyStatus.hidden = false; };
+  notifyOpen.addEventListener('click', () => {
+    const open = notifyOpen.getAttribute('aria-expanded') !== 'true';
+    notifyOpen.setAttribute('aria-expanded', String(open));
+    notifyPanel.hidden = !open;
+    if (open) { notifyForm.hidden = false; notifyStatus.hidden = true; notifyEmail.focus({preventScroll: true}); }
+  });
+  notifyEmail.addEventListener('input', () => fieldError(notifyEmail, ''));
+  notifyForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (notifySubmit.disabled) return;
+    notifyStatus.hidden = true;
+    const value = notifyEmail.value.trim();
+    const err = !value ? 'Enter your email.' : !notifyEmail.validity.valid ? 'Check the address, for example name@example.com.' : '';
+    fieldError(notifyEmail, err);
+    if (err) { notifyEmail.focus(); return; }
+    if (!notifyForm.elements.consent.checked) { notifyForm.elements.consent.setAttribute('aria-invalid', 'true'); notifyForm.elements.consent.focus(); showNotify('Please confirm consent to personal data processing.', true); return; }
+    notifySubmit.disabled = true;
+    notifySubmit.querySelector('span').textContent = 'Sending…';
+    if (notifyAttempt?.email !== value) notifyAttempt = {email: value, id: crypto.randomUUID()};
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
+    try {
+      const response = await fetch(feedbackEndpoint, {method: 'POST', credentials: 'omit', signal: controller.signal, headers: {'Content-Type': 'application/json'}, body: JSON.stringify({email: value, message: 'Velty Tag: notify me when international shipping opens.', consent: true, website: notifyForm.elements.company_url.value, locale: document.documentElement.lang, request_id: notifyAttempt.id})});
+      const result = await response.json();
+      if (!response.ok || result.ok !== true) throw new Error(response.status === 429 ? 'Too many attempts. Please try again in 10 minutes.' : 'Could not send. Please try again.');
+      showNotify('Done. We will email you when shipping to your country opens.');
+      notifyForm.reset();
+      notifyForm.hidden = true;
+      notifyAttempt = null;
+    } catch (error) {
+      showNotify(error.message || 'Could not send. Check your connection and try again.', true);
+    } finally {
+      clearTimeout(timeout);
+      notifySubmit.disabled = false;
+      notifySubmit.querySelector('span').textContent = 'Notify me';
+    }
+  });
+}
 
 // Keep the current section when switching languages; remember an explicit choice.
 document.querySelectorAll('.languages a').forEach(link => {
