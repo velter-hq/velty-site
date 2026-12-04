@@ -275,3 +275,12 @@ document.querySelectorAll('.languages a').forEach(link => {
 });
 function syncLanguageLinks(){document.querySelectorAll('.languages a').forEach(link=>{const url=new URL(link.href);url.hash=location.hash;link.href=url.href;});}
 syncLanguageLinks();addEventListener('hashchange',syncLanguageLinks);
+
+// Mobile header: "Download" goes straight to the store for this phone.
+document.querySelectorAll('.nav-download').forEach(link => {
+  const ua = navigator.userAgent || '';
+  const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const android = /Android/.test(ua);
+  const target = android ? link.dataset.android : ios ? link.dataset.ios : '';
+  if (target) { link.href = target; link.target = '_blank'; link.rel = 'noopener'; }
+});

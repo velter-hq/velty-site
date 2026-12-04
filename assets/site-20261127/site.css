@@ -97,3 +97,4 @@ html[data-motion="off"] *,html[data-motion="off"] *::before,html[data-motion="of
 .tag-device>img{-webkit-mask-image:linear-gradient(to right,transparent 55%,#000 66%);mask-image:linear-gradient(to right,transparent 55%,#000 66%)}
 .footer-top nav{flex-wrap:wrap;justify-content:flex-end}.footer-top nav a{white-space:nowrap}
 @media(max-width:650px){.tag-device{height:250px;margin-top:20px}.tag-device>img{width:629px;left:-390px;top:6px}.nfc-pill{left:237px;top:53px}}
+.nav-download,.menu-only{display:none}@media(max-width:900px){.nav-contact:not(.nav-download){display:none}.nav-download{display:flex}.nav-links>a.menu-only{display:block}}
