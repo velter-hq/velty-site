@@ -165,6 +165,16 @@ form.addEventListener('submit', async event => {
   }
 });
 
+if (!document.querySelector('#order-form')) {
+  // EN: the order button only reveals how to order, there is no form.
+  const infoOpen = document.querySelector('#order-open');
+  const infoPanel = document.querySelector('#order-panel');
+  infoOpen?.addEventListener('click', () => {
+    const open = infoOpen.getAttribute('aria-expanded') !== 'true';
+    infoOpen.setAttribute('aria-expanded', String(open));
+    infoPanel.hidden = !open;
+  });
+} else {
 const orderOpen = document.querySelector('#order-open');
 const orderPanel = document.querySelector('#order-panel');
 const orderForm = document.querySelector('#order-form');
@@ -257,6 +267,7 @@ orderForm.addEventListener('submit', async event => {
     orderSubmit.querySelector('span').textContent = t('Отправить заказ · 1 990 ₽');
   }
 });
+}
 
 // Keep the current section when switching languages; remember an explicit choice.
 document.querySelectorAll('.languages a').forEach(link => {
