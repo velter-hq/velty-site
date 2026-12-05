@@ -124,3 +124,29 @@
     plans.forEach((_, element) => finish(element));
   }
 })();
+
+// Tag card: apps close under the Screen Time overlay and reopen, in a loop while visible.
+(() => {
+  const card = document.querySelector('.tag-apps-card');
+  const status = card?.querySelector('.tac-status');
+  if (!card || !status || !('IntersectionObserver' in window)) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { card.classList.add('is-locked'); return; }
+  const STEP = 1000, OPEN_MS = 2000, LOCK_MS = 3000;
+  let timer, labelTimer, running = false;
+  const set = locked => {
+    card.classList.toggle('is-locked', locked);
+    card.classList.toggle('is-open', !locked);
+    clearTimeout(labelTimer);
+    labelTimer = setTimeout(() => { status.textContent = locked ? status.dataset.closed : status.dataset.open; }, locked ? STEP - 300 : 0);
+  };
+  const cycle = () => {
+    if (!running) return;
+    set(true);
+    timer = setTimeout(() => { if (!running) return; set(false); timer = setTimeout(cycle, STEP + OPEN_MS); }, STEP + LOCK_MS);
+  };
+  set(false);
+  new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting && !running) { running = true; timer = setTimeout(cycle, 700); }
+    else if (!entry.isIntersecting && running) { running = false; clearTimeout(timer); }
+  }), { threshold: 0.5 }).observe(card);
+})();
