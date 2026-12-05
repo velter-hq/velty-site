@@ -250,3 +250,4 @@ html[data-motion="off"] .about-video video{display:none}html[data-motion="off"] 
 .hh-tap{width:14cqw;height:14cqw;margin:-7cqw 0 0 -7cqw;background:rgba(255,255,255,.45);box-shadow:0 0 0 .6cqw rgba(255,255,255,.35),0 1cqw 3cqw rgba(0,0,0,.25)}.hp-screen.is-tap .hh-tap{animation:hhTap .65s ease-out forwards}
 @keyframes hhTap{0%{opacity:0;transform:scale(.6)}20%{opacity:1;transform:scale(1)}70%{opacity:1;transform:scale(.95)}100%{opacity:0;transform:scale(1.15)}}
 .hp-count{animation:none!important;counter-reset:none}.hp-count::after{content:none}.hp-pill-dark i{animation:none!important;width:0;transition:none}.hp-screen.is-counting .hp-pill-dark i{width:100%;transition:width 15s linear}
+@media(min-width:901px){.ap-head{grid-template-columns:1fr 1fr;gap:64px}.ap-head p{max-width:420px}}
