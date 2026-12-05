@@ -260,3 +260,5 @@ html[data-motion="off"] .about-video video{display:none}html[data-motion="off"] 
 .footer-top nav{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;justify-content:start;justify-items:start;max-width:none;width:100%;font-size:.9375rem}
 .footer-top nav a{display:inline-flex;align-items:center;gap:8px}}
 @media(max-width:900px){.nav-links>a{padding-block:14.5px}}
+.footer-outro{margin-top:48px;font-size:2rem;line-height:1.15;letter-spacing:-.02em;font-weight:500;color:var(--paper)}
+@media(max-width:700px){.footer-outro{margin-top:40px;font-size:1.5rem}}
