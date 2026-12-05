@@ -131,7 +131,7 @@
   const status = card?.querySelector('.tac-status');
   if (!card || !status || !('IntersectionObserver' in window)) return;
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) { card.classList.add('is-locked'); return; }
-  const STEP = 1000, OPEN_MS = 2000, LOCK_MS = 3000;
+  const STEP = 1100, OPEN_MS = 2200, LOCK_MS = 3300;
   let timer, labelTimer, running = false;
   const set = locked => {
     card.classList.toggle('is-locked', locked);
@@ -146,7 +146,7 @@
   };
   set(false);
   new IntersectionObserver(entries => entries.forEach(entry => {
-    if (entry.isIntersecting && !running) { running = true; timer = setTimeout(cycle, 700); }
+    if (entry.isIntersecting && !running) { running = true; timer = setTimeout(cycle, 770); }
     else if (!entry.isIntersecting && running) { running = false; clearTimeout(timer); }
   }), { threshold: 0.5 }).observe(card);
 })();
