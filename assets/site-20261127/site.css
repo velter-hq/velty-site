@@ -251,3 +251,4 @@ html[data-motion="off"] .about-video video{display:none}html[data-motion="off"] 
 @keyframes hhTap{0%{opacity:0;transform:scale(.6)}20%{opacity:1;transform:scale(1)}70%{opacity:1;transform:scale(.95)}100%{opacity:0;transform:scale(1.15)}}
 .hp-count{animation:none!important;counter-reset:none}.hp-count::after{content:none}.hp-pill-dark i{animation:none!important;width:0;transition:none}.hp-screen.is-counting .hp-pill-dark i{width:100%;transition:width 15s linear}
 @media(min-width:901px){.ap-head{grid-template-columns:1fr 1fr;gap:64px}.ap-head p{max-width:420px}}
+@media(min-width:901px){.hero-media{height:auto;aspect-ratio:1600/676;max-height:78vh}.hero-media video{object-position:50% 50%}}
