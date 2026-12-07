@@ -275,3 +275,6 @@ html[data-motion="off"] .footer-hiring-dot{animation:none}
 @media(prefers-reduced-motion:reduce){.footer-hiring-dot{animation:none}}
 @media(max-width:700px){.footer-side{align-items:flex-start}}
 @media(max-width:420px){.footer-hiring{font-size:.75rem}.footer-hiring a{padding:6px 9px;gap:4px}.footer-hiring-label{gap:6px;padding:0 4px 0 8px}}
+.attention-stat{border-top:0;padding-top:0}.attention-stat .stat-value{margin-top:0;font-size:5.5rem;line-height:1;letter-spacing:-.055em;display:flex;align-items:baseline}.attention-stat .stat-value span{color:var(--muted);letter-spacing:-.01em}.attention-stat>p{margin-top:20px}.attention-stat>p b{font-weight:600}.attention-stat .research-source{justify-content:flex-start;gap:8px;margin-top:32px;padding-top:16px;border-top:1px solid var(--line)}.attention-stat .research-source span{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.attention-stat .research-source:hover span{text-decoration-color:currentColor}.attention-stat .research-source .arrow{width:16px;height:16px}
+@media(max-width:1200px){.attention-stat .stat-value{font-size:4.25rem}}
+@media(max-width:650px){.attention-stat .stat-value{font-size:4.5rem}}
