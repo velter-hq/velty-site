@@ -278,3 +278,9 @@ html[data-motion="off"] .footer-hiring-dot{animation:none}
 .attention-stat{border-top:0;padding-top:0}.attention-stat .stat-value{margin-top:0;font-size:5.5rem;line-height:1;letter-spacing:-.055em;display:flex;align-items:baseline}.attention-stat .stat-value span{color:var(--muted);letter-spacing:-.01em}.attention-stat>p{margin-top:20px}.attention-stat>p b{font-weight:600}.attention-stat .research-source{justify-content:flex-start;gap:8px;margin-top:32px;padding-top:16px;border-top:1px solid var(--line)}.attention-stat .research-source span{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.attention-stat .research-source:hover span{text-decoration-color:currentColor}.attention-stat .research-source .arrow{width:16px;height:16px}
 @media(max-width:1200px){.attention-stat .stat-value{font-size:4.25rem}}
 @media(max-width:650px){.attention-stat .stat-value{font-size:4.5rem}}
+
+@media (min-width: 901px) {
+  .hero-top { grid-template-columns: minmax(0, 1fr) max-content; }
+  .hero-side { align-self: center; }
+  .hero-side p > span { display: block; }
+}
