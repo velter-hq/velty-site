@@ -284,3 +284,7 @@ html[data-motion="off"] .footer-hiring-dot{animation:none}
   .hero-side { align-self: center; }
   .hero-side p > span { display: block; }
 }
+
+.expert-quote{padding-block:0 120px;margin-top:-40px}.expert-quote figure{border-top:1px solid var(--line);padding-top:56px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:0 40px;max-width:1120px}.expert-quote figure:before{content:"“";font-family:Georgia,"Times New Roman",serif;font-size:8rem;line-height:.85;color:var(--line);letter-spacing:0;grid-row:1/3}.expert-quote blockquote{margin:0}.expert-quote blockquote p{font-size:2.125rem;line-height:1.3;letter-spacing:-.025em;color:var(--ink);text-wrap:pretty}.expert-quote figcaption{margin-top:32px;display:flex;flex-direction:column;gap:4px;font-size:1rem;line-height:1.5}.expert-quote figcaption b{font-weight:500}.expert-quote figcaption span{color:var(--muted);font-size:.9375rem}
+@media(max-width:900px){.expert-quote{padding-block:16px 80px}.expert-quote figure{grid-template-columns:72px minmax(0,1fr);gap:0 20px;padding-top:40px}.expert-quote figure:before{font-size:5rem}.expert-quote blockquote p{font-size:1.625rem}}
+@media(max-width:650px){.expert-quote{padding-block:8px 56px}.expert-quote figure{grid-template-columns:1fr;padding-top:32px}.expert-quote figure:before{font-size:4.5rem;line-height:1;height:40px;overflow:hidden;grid-row:auto;margin-bottom:8px}.expert-quote blockquote p{font-size:1.375rem;line-height:1.36}.expert-quote figcaption{margin-top:24px}}
