@@ -190,7 +190,7 @@ main .arrow,.footer .arrow{display:none}.nav-download .arrow,#order-open .arrow{
 .contact>.contact-photo img{position:static!important;inset:auto;border-radius:3px;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 35%}
 .contact>.contact-photo .hand-note{position:static;background:none;padding:14px 6px 16px;border-radius:0;text-align:center;color:#5f5952;font-size:1.625rem}
 .contact>.contact-photo .hand-note:before,.contact>.contact-photo .hand-note:after{content:none}
-@media(min-width:901px){.contact>.contact-photo{height:auto;align-self:center;max-width:560px;justify-self:center}}
+@media(min-width:901px){.contact>.contact-photo{height:auto;align-self:center;width:100%;max-width:560px;justify-self:center}}
 @media(max-width:900px){.contact>.contact-photo{transform:rotate(-1.5deg);margin-inline:6px}.contact>.contact-photo .hand-note{font-size:1.25rem}}
 @font-face{font-family:"Velty Hand";src:url('../Caveat-subset.woff') format('woff');font-weight:500;font-style:normal;font-display:swap}
 .hand-note{font-family:"Velty Hand",cursive;font-weight:500}.contact>.contact-photo .hand-note{font-size:1.875rem;line-height:1;color:#4d4741;transform:rotate(-1deg)}
