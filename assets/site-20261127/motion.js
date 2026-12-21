@@ -5,7 +5,7 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const plans = new Map();
   let observer;
-  const headingSelector = 'main h1, main h2, main h3';
+  const headingSelector = '.hero h1';
   const graphemes = typeof Intl.Segmenter === 'function'
     ? new Intl.Segmenter(root.lang, { granularity: 'grapheme' }) : null;
   const letters = text => graphemes

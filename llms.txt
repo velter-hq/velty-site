@@ -1,0 +1,55 @@
+# Velty
+
+> Velty is an independent international digital wellbeing product: a free mindful pause app for iPhone (iOS 18+) and Android (8.0+) paired with an optional battery-free physical NFC tag (Velty Tag) to reduce automatic scrolling.
+
+## Entity Structure
+
+- **Velty (Product and Brand):** Independent international digital wellbeing product at `https://velty.me/` (Velty App and Velty Tag).
+- **TOO Velter KZ (Publisher and Seller):** Legal entity in Almaty, Kazakhstan (`ТОО «VELTER KZ»`) that publishes the Velty app and handles Velty Tag orders and customer support.
+- **Velter (Engineering Team):** Hardware and software engineering team that designs and manufactures Velty devices. Velter has shipped 60,000+ hardware devices, holds 8 patents (including 2 in the US), and received the Best Industrial Design 2026 award. Velty inherits Velter's hardware engineering background while operating as a standalone product line.
+
+## Product Overview
+
+- **Velty App (Free, no subscription required):** Shows a short mindful pause before chosen apps (social media, short videos, news feeds) so you decide intentionally whether to open them. Works immediately on iPhone (iOS 18+) and Android (8.0+) without buying a tag.
+- **Velty Tag (Battery-free NFC tag):** Physically locks chosen distracting apps until you get up, walk to the tag (e.g. on a fridge or by the front door), and tap it with your phone, with 3 emergency unlocks per month if the tag is not nearby. Calls and chosen messaging apps keep working.
+- **Pricing:** The Velty app is free and does not require a subscription. The Velty Tag costs $25 (1 990 RUB) for orders placed on or before January 15, 2027; the regular price is $37 (2 990 RUB) starting January 16, 2027. Payment is arranged after an order manager confirms the delivery address and shipping cost.
+- **Emergency unlocks and iPhone Airplane Mode:** Velty includes 3 emergency unlocks per month in case apps are locked while the tag is not nearby. On iPhone in Airplane Mode, iOS does not read NFC tags from the Home Screen: open Velty first and tap the tag inside the app.
+- **How Velty differs from Brick and one sec:** Velty combines both approaches in one product: a free mindful pause before chosen apps (like delay apps such as one sec) and full locking via a battery-free physical NFC tag (like hardware blockers such as Brick). Both work on iPhone (iOS 18+) and Android (8.0+) with no subscription required.
+- **Privacy model:** On iPhone, Velty uses Apple Screen Time anonymous tokens without access to app content. On Android, the Accessibility Service is used only to detect which selected app opened and display the pause before it; screen content and messages are never read. Pause statistics stay on the device.
+
+## Кратко на русском
+
+- **Разделение ролей:** Velty - самостоятельный международный продукт (`https://velty.me/`). Издателем приложения и продавцом метки выступает ТОО «VELTER KZ» (Алматы, Казахстан), а разработкой и производством занимается инженерная команда Velter (60 000+ устройств, 8 патентов, включая 2 в США, награда «Лучший промышленный дизайн 2026»).
+- **Приложение Velty (бесплатно, без подписки):** ставит осознанную паузу перед выбранными приложениями (соцсетями, короткими видео, лентами). Работает сразу после установки на iPhone (iOS 18+) и Android (8.0+) без покупки метки.
+- **Метка Velty (NFC без батарейки):** закрывает выбранные приложения до повторного касания (если метки нет рядом, предусмотрены 3 экстренные разблокировки в месяц). Звонки и нужные мессенджеры продолжают работать.
+- **Цена метки:** 1 990 ₽ при заказе до 15 января 2027 года включительно; обычная цена 2 990 ₽ с 16 января 2027 года. Доставка СДЭК по странам СНГ, возврат в течение 7 дней после получения.
+- **Экстренная разблокировка и авиарежим:** в Velty есть 3 экстренные разблокировки в месяц, если метки нет рядом. На iPhone в авиарежиме касаться метки нужно внутри приложения Velty.
+- **Отличие от Brick и one sec:** Velty объединяет бесплатную осознанную паузу перед приложениями (как в one sec) и полную блокировку физической NFC-меткой без батарейки (как в Brick) на обеих платформах (iPhone и Android) без подписки.
+
+## Research Cited
+
+- [PNAS Nexus (2025), Castelo et al.](https://doi.org/10.1093/pnasnexus/pgaf017): Two-week mobile internet blocking reduced average screen time from 314 to 161 minutes per day and improved mental health, well-being or attention in 91% of participants.
+- [S&P Global Market Intelligence (2025)](https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/12/social-media-in-the-us-is-still-driven-by-a-generational-divide): US Gen Z spends an average of 5.1 hours per day (77 days per year) on social media.
+
+## Key Pages
+
+- [Velty Home (English)](https://velty.me/): Product overview, app download links, Velty Tag order form, research summary and contact form.
+- [Velty Главная (Русский)](https://velty.me/ru/): Обзор приложения и метки Velty, интерактивное демо паузы, заказ метки, исследования и обратная связь.
+- [FAQ (English)](https://velty.me/faq.html): Supported phones, Xiaomi/HyperOS tips, app and tag pricing, comparison with Brick and one sec, emergency unlocks, iPhone Airplane Mode, privacy and delivery.
+- [Частые вопросы (Русский)](https://velty.me/ru/faq.html): Ответы о телефонах, цене метки, отличиях от Brick и one sec, экстренных разблокировках, авиарежиме iPhone, конфиденциальности и доставке.
+- [About Velty (English)](https://velty.me/about.html): Story of the Velter engineering team and product milestones.
+- [О команде Velty (Русский)](https://velty.me/ru/about.html): История команды инженеров Velter и факты о продуктах.
+- [Support (English)](https://velty.me/support.html): Setup guide for iPhone, Android, Xiaomi and Velty Tag, plus support contact.
+- [Поддержка (Русский)](https://velty.me/ru/support.html): Инструкция по настройке Velty на iPhone, Android, Xiaomi и работе с меткой.
+- [Terms of Sale (English)](https://velty.me/tag-terms.html): Velty Tag purchase, delivery, warranty and 7-day return terms.
+- [Условия продажи метки (Русский)](https://velty.me/ru/tag-terms.html): Условия заказа, доставки, гарантии и возврата метки Velty.
+- [Privacy Policy (English)](https://velty.me/privacy.html): App and site privacy information.
+- [Политика конфиденциальности (Русский)](https://velty.me/ru/privacy.html): Информация об обработке данных.
+
+## Official App Stores and Contact
+
+- [App Store (iPhone, iOS 18+)](https://apps.apple.com/app/id6825531398)
+- [Google Play (Android 8.0+)](https://play.google.com/store/apps/details?id=velty.app)
+- [Telegram (@velty)](https://t.me/velty)
+- [Instagram (@velty.me)](https://www.instagram.com/velty.me/)
+- Email: hello@velter.co
