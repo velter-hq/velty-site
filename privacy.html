@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- seo -->
   <title>Velty Privacy Policy</title>
-  <meta name="description" content="Velty app privacy and email addresses submitted to the website waitlist.">
+  <meta name="description" content="What data Velty stores, why it needs your email and how to delete your account.">
   <link rel="canonical" href="https://velty.me/privacy.html">
   <link rel="alternate" hreflang="ru" href="https://velty.me/ru/privacy.html">
   <link rel="alternate" hreflang="en" href="https://velty.me/privacy.html">
@@ -16,7 +16,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:title" content="Velty Privacy Policy">
-  <meta property="og:description" content="Velty app privacy and email addresses submitted to the website waitlist.">
+  <meta property="og:description" content="What data Velty stores, why it needs your email and how to delete your account.">
   <meta property="og:image" content="https://velty.me/assets/velty-og-en-20261205c.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Velty: a pause before social media">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Velty Privacy Policy">
-  <meta name="twitter:description" content="Velty app privacy and email addresses submitted to the website waitlist.">
+  <meta name="twitter:description" content="What data Velty stores, why it needs your email and how to delete your account.">
   <meta name="twitter:image" content="https://velty.me/assets/velty-og-en-20261205c.jpg">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Velty","item":"https://velty.me/"},{"@type":"ListItem","position":2,"name":"Privacy","item":"https://velty.me/privacy.html"}]}</script>
   <!-- /seo -->
@@ -42,61 +42,67 @@
 <p>Updated: 27 December 2026</p>
 
 <div class="card">
-<p><strong>In short:</strong> The Velty mobile app does not send your personal data to our servers. Everything Velty knows stays on your phone (iPhone or Android). There is no advertising and no tracking.</p>
+<p><strong>In short:</strong> the apps you choose, your pauses and your stats stay on your phone. Your account uses your email and tag ID so nobody else can link your tag. We do not sell your data.</p>
 </div>
 
-<h2>Who we are</h2>
-<p>Velty is made by VELTER KZ. Contact: <a href="mailto:hello@velter.co?subject=Velty%20privacy">hello@velter.co</a>.</p>
+<h2 id="account">Account and tag</h2>
+<p>This section applies to versions of Velty with account sign-in. By creating an account, you agree to this policy.</p>
+<ul>
+<li><strong>Why we need your email.</strong> To sign you in and keep your tag linked to you. Nobody else can link it to their account. We do not send ads to this email.</li>
+<li><strong>What we store.</strong> Your email, your tag IDs and the date you linked them. If you sign in with Google, also the name on your profile. We never see your password.</li>
+<li><strong>Where.</strong> Your email and tag IDs are stored on our server. Sign-in runs on Firebase, a Google service. Google processes sign-in data in the United States and keeps IP addresses for a few weeks to protect accounts.</li>
+<li><strong>How to delete it.</strong> Delete your account in Velty settings or email <a href="mailto:hello@velter.co">hello@velter.co</a> from that address. To delete the tag link as well, email us.</li>
+</ul>
 
 <h2>What stays on your phone</h2>
-<p>To work, Velty stores the following on your device only:</p>
 <ul>
-<li>your settings (pause length, pause mode, schedule, theme);</li>
-<li>pause statistics: how many pauses you had, how many times you changed your mind or opened an app, and the optional “why” answers;</li>
-<li>the list of apps you chose. On iPhone, Apple’s Screen Time picker gives Velty only anonymous tokens for these apps — Velty cannot see which apps they are or what you do in them. On Android, Velty keeps the package names of the apps you picked;</li>
-<li>if you use Velty Tag: the ID of your NFC tag and how long apps stayed locked by it.</li>
+<li>the apps you choose and your scenarios;</li>
+<li>pause length, schedule and other settings;</li>
+<li>stats: how often you opened an app or changed your mind, and how long your tag kept apps locked.</li>
 </ul>
-<p>This data is not sent to us or to anyone else. You can erase statistics in Velty → Settings → Reset statistics, or remove all data by deleting the app.</p>
+<p>We cannot see any of this. On iPhone, Velty itself does not know the names of the apps you choose, because the system gives it anonymous codes. You can reset your stats in Velty settings. Everything else is removed when you delete the app.</p>
 
-<h2>Apple features Velty uses</h2>
+<h2>What leaves your phone</h2>
 <ul>
-<li><strong>Screen Time (Family Controls).</strong> Used only on your device to show Apple’s pause screen over the apps you chose and to know when the time you picked is up. Velty does not receive your usage history.</li>
-<li><strong>Shortcuts (optional).</strong> The pause works without it. If you add the Velty shortcut, it tells Velty which app you are opening, so the pause can start right away. This stays on the device.</li>
-<li><strong>Live Activities.</strong> The breathing ring in the Dynamic Island during a pause.</li>
-<li><strong>NFC (Velty Tag).</strong> Velty reads your tag’s ID to lock or unlock the apps you chose. None of your data is written to the tag or sent from it.</li>
+<li><strong>Settings request.</strong> When Velty starts, it loads its settings through Firebase. Google receives your IP address and a technical installation ID.</li>
+<li><strong>Crash reports on Android.</strong> If something fails in Velty, a report goes to Firebase with your phone model, Android and Velty versions and the place in the code where it happened. It does not include your email or the names of the apps you chose.</li>
 </ul>
 
-<h2>Android: what Velty uses</h2>
+<h2>Permissions Velty uses</h2>
 <ul>
-<li><strong>Accessibility service.</strong> Velty uses the Android accessibility service only to know which app is opened (its package name) and to show the pause before it. Velty does not read screen content, taps or text, and does not keep a history of other apps outside your phone.</li>
-<li><strong>NFC.</strong> To read your Velty Tag’s ID. None of your data is written to the tag.</li>
-<li><strong>Notifications.</strong> Only a silent notification with the minutes left after you open an app — no reminders.</li>
-<li><strong>No internet permission.</strong> The Android app cannot connect to the internet, so nothing can leave your phone. Data is excluded from Android cloud backups and device-to-device transfer.</li>
+<li><strong>Screen Time on iPhone.</strong> To show a pause before the apps you choose. We do not receive your usage history.</li>
+<li><strong>Shortcuts on iPhone, optional.</strong> The pause works without it. With the Velty shortcut, it starts right away.</li>
+<li><strong>Accessibility on Android.</strong> To know which app was opened and show a pause before it. Velty does not read the text on your screen or your taps.</li>
+<li><strong>Usage access on Android, optional.</strong> To show your time in apps. This data stays on your phone.</li>
+<li><strong>NFC.</strong> Velty reads your tag’s ID to lock or unlock the apps you chose. None of your data is written to the tag. The ID is sent to our server only when you link the tag to your account.</li>
+<li><strong>Bluetooth and location.</strong> Only for the Velty beacon, to know when it is nearby. We do not store your location or send it anywhere.</li>
+<li><strong>Notifications.</strong> To show how many minutes are left. Your phone creates them itself.</li>
 </ul>
 
-<h2>What we don’t do</h2>
+<h2>The velty.me website</h2>
 <ul>
-<li>No reminders: Velty does not send push notifications or local reminders (on Android, only the silent countdown described above).</li>
-<li>No analytics or advertising SDKs, no tracking across apps or websites.</li>
-<li>We do not sell app data or transfer it from your device.</li>
+<li id="feedback"><strong>Contact form.</strong> We store your email, message, page language, submission time and consent record so we can reply. We do not add you to a mailing list. Messages are kept on our contractor’s server with password-protected access.</li>
+<li id="waitlist"><strong>Waitlist.</strong> If you joined it earlier, we have your email, page language, submission source, signup time and consent record. We use them to send Velty news. To unsubscribe, email <a href="mailto:hello@velter.co">hello@velter.co</a>.</li>
+<li id="order"><strong>Tag orders.</strong> Your name, phone number and address are covered by a <a href="order-privacy.html">separate policy for buyers</a>. Sales follow <a href="tag-terms.html">these terms</a>.</li>
+<li><strong>Visits.</strong> The website runs on GitHub Pages, and GitHub logs IP addresses for security. There are no advertising or analytics trackers on the website.</li>
 </ul>
 
-<h2>Links</h2>
-<p>Velty has a link to the Velter website. If you open it, that website’s own privacy policy applies.</p>
+<h2>How long we keep data and who receives it</h2>
+<p>We keep account data for as long as you have an account. We keep website messages and signups while they are needed or until you ask us to delete them.</p>
+<p>Only the services named on this page receive your data. We share it with public authorities when the law requires it.</p>
+
+<h2>Your rights</h2>
+<p>You can ask what data we hold about you, correct or delete it, and withdraw your consent. Email <a href="mailto:hello@velter.co">hello@velter.co</a> and we will reply within 10 business days. If you are not satisfied with our reply, you can contact the data protection authority in your country.</p>
 
 <h2>Children</h2>
-<p>The Velty mobile app does not collect personal data from anyone, including children.</p>
+<p>Without an account, Velty does not ask for a name or email. If a child created an account without your permission, email us and we will delete it.</p>
 
-<h2 id="waitlist">Website waitlist</h2>
-<p>This section covers the website form, separately from mobile app data. When you join the waitlist, we store your email address, page language, submission source, signup time and consent version. We use this information to send Velty launch and product availability news.</p>
-<p>Your address is saved only after you submit the form and agree to receive news. The list is stored on our server outside the public website files. Access to the list and CSV export is password protected. We do not sell the list or publish addresses. The form does not connect advertising or analytics services.</p>
-<p>We keep your signup while it is needed for launch news or until you ask us to remove it. To remove your address or withdraw consent, email <a href="mailto:hello@velter.co?subject=Velty%20waitlist">hello@velter.co</a> from that address. You can also contact us to ask what signup information we hold about you.</p>
+<h2>Who is responsible for your data</h2>
+<p>VELTER KZ LLP, BIN 221040042627. 8 Nauryzbai Batyr St., Almaly District, Almaty, Republic of Kazakhstan. Email <a href="mailto:hello@velter.co">hello@velter.co</a>.</p>
+
 <h2>Changes</h2>
-<p>If this policy changes, we will update this page and the effective date. If Velty ever starts sending any data off the device, we will ask for your consent first.</p>
+<p>When this policy changes, we update this page and the date. If we start collecting anything new, we will describe it here first.</p>
 
-<h2 id="feedback">Website contact form</h2>
-<p>When you send a message through the contact form, we save your reply email, message, page language, submission time and consent version. We use these details to handle your request and reply, not to subscribe you to a mailing list.</p>
-<p>Messages are stored on our server separately from public website files. Access and CSV exports are password protected. To ask what data is held, request deletion or withdraw consent, contact <a href="mailto:hello@velter.co">hello@velter.co</a>.</p>
 <nav>
 <a href="index.html">Velty</a>
 <a href="support.html">Support</a>
