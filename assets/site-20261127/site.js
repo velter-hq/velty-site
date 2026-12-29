@@ -272,6 +272,11 @@ form.addEventListener('submit', async event => {
 });
 }
 
+// Баннеры с датой окончания скрываются сами.
+document.querySelectorAll('[data-until]').forEach(el => {
+  if (Date.now() >= Date.parse(el.dataset.until)) el.hidden = true;
+});
+
 if (!document.querySelector('#order-form')) {
   // EN: no order form, the button opens "How ordering works".
   const infoOpen = document.querySelector('#order-open');
